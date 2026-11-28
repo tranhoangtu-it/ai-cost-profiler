@@ -7,6 +7,14 @@
 
 Full-stack platform for profiling token usage, latency, streaming costs, and spend attribution across OpenAI, Anthropic, and Google Gemini.
 
+<p align="center"><img src="assets/quickstart-demo.svg" alt="AI Cost Profiler Quickstart" width="760" /></p>
+
+## 1-Line Quick Start
+
+```bash
+pnpm install && docker compose up -d && pnpm dev
+```
+
 ## Features
 
 - **Real-Time Cost & Latency Analytics** — Aggregate token spend, latency percentiles, and throughput per model, provider, and API key.
